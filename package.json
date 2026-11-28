@@ -21,6 +21,6 @@
     "typescript": "~5.9.3",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@types/node": "^24"
+    "@types/node": "^26"
   }
 }
