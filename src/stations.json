@@ -1,0 +1,346 @@
+[
+  {
+    "id": "vov3",
+    "name": "VOV3",
+    "category": "Âm nhạc",
+    "description": "Văn học, nghệ thuật và âm nhạc",
+    "image": "hien-nha",
+    "source": "https://vovmedia.vn/radio/vov3",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vov3.sdp_aac/playlist.m3u8",
+      "https://audio-lss.vov.vn/live/vov3.m3u8"
+    ]
+  },
+  {
+    "id": "vov1",
+    "name": "VOV1",
+    "category": "Thời sự",
+    "description": "Tin tức và các vấn đề thời sự",
+    "image": "bo-bien",
+    "source": "https://vovmedia.vn/radio/vov1",
+    "streams": [
+      "https://audio-lss.vov.vn/live/vov1.m3u8",
+      "https://str.vov.gov.vn/vovlive/vov1vov5Vietnamese.sdp_aac/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "vov2",
+    "name": "VOV2",
+    "category": "Văn hóa",
+    "description": "Văn hóa, xã hội và dân tộc",
+    "image": "vuon-mua",
+    "source": "https://vovmedia.vn/radio/vov2",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vov2.sdp_aac/playlist.m3u8",
+      "https://audio-lss.vov.vn/live/vov2.m3u8"
+    ]
+  },
+  {
+    "id": "gthn",
+    "name": "VOV Giao thông Hà Nội",
+    "category": "Giao thông",
+    "description": "Nhịp giao thông Thủ đô",
+    "image": "mai-pho",
+    "source": "https://vovmedia.vn/radio/vov-giao-thong-ha-noi",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "gthcm",
+    "name": "VOV Giao thông TP.HCM",
+    "category": "Giao thông",
+    "description": "Giao thông và đời sống thành phố",
+    "image": "hien-nha",
+    "source": "https://vovmedia.vn/radio/vov-giao-thong-tp-hcm",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mekong",
+    "name": "Mekong FM",
+    "category": "Giao thông",
+    "description": "Nhịp sống đồng bằng sông Cửu Long",
+    "image": "vuon-mua",
+    "source": "https://vovmedia.vn/radio/vov-giao-thong-mekong",
+    "streams": [
+      "https://str.vov.gov.vn/vovlive/vovgtMeKong.sdp_aac/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "sonata",
+    "name": "VOV Sonata FM 89",
+    "category": "Âm nhạc",
+    "description": "Âm nhạc trên sóng FM 89 MHz",
+    "image": "day-dan",
+    "source": "https://vovmedia.vn/radio/vov-sonata-fm89",
+    "streams": [
+      "https://audio-lss.vov.vn/live/sonata.m3u8"
+    ]
+  },
+  {
+    "id": "duyen-hai",
+    "name": "Duyên Hải FM",
+    "category": "Giao thông",
+    "description": "Giao thông và đời sống vùng duyên hải",
+    "image": "bo-bien",
+    "source": "https://vovgiaothong.vn/",
+    "streams": [
+      "https://play.vovgiaothong.vn/live/duyenhai2/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "voh999",
+    "name": "VOH FM 99.9",
+    "category": "Địa phương",
+    "description": "Đài Phát thanh và Truyền hình TP.HCM · VOH FM 99.9",
+    "image": "mai-pho",
+    "source": "https://voh.com.vn/radio/kenh-fm-999-02221123001000999.html",
+    "streams": [
+      "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05OS45LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.zVLoKcCW3tFLySpEQHcYh11PHIxk2ZE1pj5P-GFIm1I-/htvc/VOH-FM99.9.adm.tms/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "voh956",
+    "name": "VOH FM 95.6",
+    "category": "Địa phương",
+    "description": "Đài Phát thanh và Truyền hình TP.HCM · VOH FM 95.6",
+    "image": "mai-pho",
+    "source": "https://voh.com.vn/radio/kenh-fm-956-02221123001000956.html",
+    "streams": [
+      "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk05NS42LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.isr2nlUkXOPGSxT-KT8FcZQFCcXn58RZrCyqoB3zDGg-/htvc/VOH-FM95.6.adm.tms/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "voh877",
+    "name": "VOH FM 87.7",
+    "category": "Địa phương",
+    "description": "Đài Phát thanh và Truyền hình TP.HCM · VOH FM 87.7",
+    "image": "mai-pho",
+    "source": "https://voh.com.vn/radio/kenh-fm-877-02221123001000877.html",
+    "streams": [
+      "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtRk04Ny43LmFkbS50bXMvIiwiZXhwIjoxOTI0OTI1MjI4fQ.uqGbd46T32wvTu5qrL2cOng9Vsf7ZHbSTE10PHpP2bE-/htvc/VOH-FM87.7.adm.tms/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "voh610",
+    "name": "VOH AM 610",
+    "category": "Địa phương",
+    "description": "Đài Phát thanh và Truyền hình TP.HCM · VOH AM 610",
+    "image": "mai-pho",
+    "source": "https://voh.com.vn/radio/kenh-am-610-02221123001000610.html",
+    "streams": [
+      "https://1011337676.vnns.net/-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1cmkiOiIvaHR2Yy9WT0gtQU02MTAuYWRtLnRtcy8iLCJleHAiOjE5MjQ5MjUyMjh9.dAa1es3LlAVnvQ-oLGNBqfEI0yz7fPrjEML_rJAklMQ-/htvc/VOH-AM610.adm.tms/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "son-la",
+    "name": "Sơn La FM",
+    "category": "Địa phương",
+    "description": "Sơn La · FM 96 MHz",
+    "image": "bo-bien",
+    "source": "https://sonlatv.vn/",
+    "streams": [
+      "https://cdn.sonlatv.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "thai-nguyen",
+    "name": "Thái Nguyên FM",
+    "category": "Địa phương",
+    "description": "Thái Nguyên · FM 106.5 MHz",
+    "image": "vuon-mua",
+    "source": "https://thainguyentv.vn/",
+    "streams": [
+      "https://radio.thainguyentv.vn/hls/livestream.m3u8"
+    ]
+  },
+  {
+    "id": "qnr1",
+    "name": "Quảng Ninh QNR1",
+    "category": "Địa phương",
+    "description": "Quảng Ninh · FM 97.8 MHz",
+    "image": "mai-pho",
+    "source": "https://baoquangninh.vn/",
+    "streams": [
+      "https://live.baoquangninh.vn/qtvlive/qnr1.m3u8"
+    ]
+  },
+  {
+    "id": "qnr2",
+    "name": "Quảng Ninh QNR2",
+    "category": "Địa phương",
+    "description": "Quảng Ninh · FM 94.7 MHz",
+    "image": "hien-nha",
+    "source": "https://baoquangninh.vn/",
+    "streams": [
+      "https://live.baoquangninh.vn/qtvlive/qnr2.m3u8"
+    ]
+  },
+  {
+    "id": "hai-phong-937",
+    "name": "Hải Phòng FM 93.7",
+    "category": "Địa phương",
+    "description": "Kênh phát thanh tổng hợp Hải Phòng",
+    "image": "bo-bien",
+    "source": "https://thhp.vn/",
+    "streams": [
+      "https://live.mediatech.vn/live/2853ef29ebf29c64155acb32d102dd69a4a/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "hai-phong-1022",
+    "name": "Hải Phòng FM 102.2",
+    "category": "Địa phương",
+    "description": "Kênh giao thông Hải Phòng",
+    "image": "vuon-mua",
+    "source": "https://thhp.vn/",
+    "streams": [
+      "https://live.mediatech.vn/live/285c1421f29d05045909836b37313898e2f/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "hung-yen",
+    "name": "Hưng Yên FM",
+    "category": "Địa phương",
+    "description": "Hưng Yên · FM 92.7 MHz",
+    "image": "mai-pho",
+    "source": "https://hungyentv.vn/",
+    "streams": [
+      "https://live.mediatech.vn/live/285b6e443bc30734725a940da8b0629655b/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "ninh-binh",
+    "name": "Ninh Bình FM",
+    "category": "Địa phương",
+    "description": "Ninh Bình · FM 98.1 MHz",
+    "image": "hien-nha",
+    "source": "https://nbtv.vn/",
+    "streams": [
+      "https://live.mediatech.vn/live/285391a08f01f83458793b293c5e9517265/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "nghe-an",
+    "name": "Nghệ An FM",
+    "category": "Địa phương",
+    "description": "Nghệ An · FM 99.6 MHz",
+    "image": "bo-bien",
+    "source": "https://truyenhinhnghean.vn/",
+    "streams": [
+      "https://live.mediatech.vn/live/285bfb777e354ec43038aa68950adbac3a4/chunklist.m3u8"
+    ]
+  },
+  {
+    "id": "da-nang",
+    "name": "Đà Nẵng FM",
+    "category": "Địa phương",
+    "description": "Phát thanh Đà Nẵng",
+    "image": "vuon-mua",
+    "source": "https://danangtv.vn/",
+    "streams": [
+      "https://live.mediatech.vn/live/2858a998b1c7fbf4522accd5554588ceae3/chunklist.m3u8"
+    ]
+  },
+  {
+    "id": "dak-lak",
+    "name": "Đắk Lắk FM",
+    "category": "Địa phương",
+    "description": "Phát thanh Đắk Lắk",
+    "image": "mai-pho",
+    "source": "https://drt.vn/",
+    "streams": [
+      "https://cdn.drt.vn/live/285054c4567dea54b3fb14bfd60d61230b5/chunklist.m3u8"
+    ]
+  },
+  {
+    "id": "dong-thap",
+    "name": "Đồng Tháp FM",
+    "category": "Địa phương",
+    "description": "Đồng Tháp · FM 98.4 MHz",
+    "image": "hien-nha",
+    "source": "https://thdt.vn/",
+    "streams": [
+      "https://618b88f69e53b.streamlock.net/THDTR/thdtradio/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "hau-giang",
+    "name": "Hậu Giang FM",
+    "category": "Địa phương",
+    "description": "Cần Thơ · Kênh khu vực Hậu Giang FM 89.6 MHz",
+    "image": "bo-bien",
+    "source": "https://canthotv.vn/",
+    "streams": [
+      "https://live.canthotv.vn/live/radiocs2/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "quang-tri",
+    "name": "Quảng Trị FM",
+    "category": "Địa phương",
+    "description": "Phát thanh Quảng Trị",
+    "image": "vuon-mua",
+    "source": "https://baoquangtri.vn/",
+    "streams": [
+      "https://tructuyen.baoquangtri.vn:5443/LiveApp/streams/20VcR6dL2B9Krwob13486956694488871.m3u8"
+    ]
+  },
+  {
+    "id": "cherry-tin",
+    "name": "Cherry Radio – Tin tức",
+    "category": "Quốc tế tiếng Việt",
+    "description": "Tin tức và giải trí tiếng Việt tại Úc",
+    "image": "hien-nha",
+    "source": "https://cherryradio.com.au/",
+    "streams": [
+      "https://cherryradio.com.au/stream/tin-tuc.mp3"
+    ]
+  },
+  {
+    "id": "cherry-nhac",
+    "name": "Cherry Radio – Trữ tình",
+    "category": "Quốc tế tiếng Việt",
+    "description": "Nhạc trữ tình trên đài Cherry Radio của Úc",
+    "image": "day-dan",
+    "source": "https://cherryradio.com.au/",
+    "streams": [
+      "https://cherryradio.com.au/stream/tru-tinh.mp3"
+    ]
+  },
+  {
+    "id": "rfi",
+    "name": "RFI Tiếng Việt",
+    "category": "Quốc tế tiếng Việt",
+    "description": "Thời sự quốc tế bằng tiếng Việt từ Pháp",
+    "image": "hien-nha",
+    "source": "https://www.rfi.fr/vi/",
+    "streams": [
+      "https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3"
+    ]
+  },
+  {
+    "id": "rva",
+    "name": "RVA Tiếng Việt",
+    "category": "Quốc tế tiếng Việt",
+    "description": "Chương trình Công giáo tiếng Việt của Radio Veritas Asia",
+    "image": "hien-nha",
+    "source": "https://vietnamese.rvasia.org/",
+    "streams": [
+      "https://livestream.rvasia.org:8443/Vietnamese.mp3"
+    ]
+  },
+  {
+    "id": "replay",
+    "name": "Replay News Tiếng Việt",
+    "category": "Quốc tế tiếng Việt",
+    "description": "Bản tin tiếng Việt của Replay News",
+    "image": "hien-nha",
+    "source": "https://www.replaynews.net/",
+    "streams": [
+      "https://replaynewsvi.ice.infomaniak.ch/replaynewsve-128.mp3"
+    ]
+  }
+]
